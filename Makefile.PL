@@ -10,7 +10,7 @@ my $version = '4.03';
 my $webpages = "../public_html";
 my $git      = "https://github.com/markov2/perl5-Mail-Box";
 my $publish  = "../public_html/mail-box";
-my $homepage = "http://perl.overmeer.net/CPAN/";
+my $homepage = "https://perl.overmeer.net/CPAN/";
 
 my %oodist   = (
 	oodoc_version => 3.05,
@@ -24,6 +24,7 @@ my %oodist   = (
 		'../Mail-Box-POP3',
 		'../Mail-Box-Parser-C',
 		'../Mail-Message',
+		'../Mail-Message-Send',
 		'../Mail-Transport',
 		'../MailTools',
 		'../Object-Realize-Later',
@@ -127,7 +128,7 @@ WriteMakefile
 				web  => "$git/issues",
 			},
 			homepage => $homepage,
-			license  => [ 'http//dev.perl.org/licenses/' ],
+			license  => [ 'https://dev.perl.org/licenses/' ],
 		},
 		prereqs => {
 			runtime => {

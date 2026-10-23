@@ -10,6 +10,9 @@ TODO: Mail::Box::Message::new(body_type) not used?
 
 version 4.03:
 
+	Improvements:
+	- add Mail::Message::Sign to the docs.
+
 version 4.02: Fri 10 Apr 11:03:23 CEST 2026
 
 	Improvements:
