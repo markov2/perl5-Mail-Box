@@ -159,7 +159,7 @@ sub new(@)
 	  : ref $args{method} eq 'ARRAY' ? 'MULTI'
 	  :    uc $args{method};
 
-	my $create = $lockers{$method} || $args{$method}
+	my $create = $lockers{$method} || $args{method}
 		or error __x"no locking method {name} defined: use {avail}.", name => $method, avail => [ keys %lockers ];
 
 	# compile the locking module (if needed)

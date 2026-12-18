@@ -10,6 +10,9 @@ TODO: Mail::Box::Message::new(body_type) not used?
 
 version 4.03:
 
+	Fixes:
+	- ::Locker method as class
+
 	Improvements:
 	- add Mail::Message::Sign to the docs.
 
