@@ -15,6 +15,7 @@ version 4.03:
 
 	Improvements:
 	- add Mail::Message::Sign to the docs.
+	- rewrite scripts/takemail [suggested by C-02]
 
 version 4.02: Fri 10 Apr 11:03:23 CEST 2026
 
